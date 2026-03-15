@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Hero Section */
+
+.hero-section {
+    background: linear-gradient(120deg, #4e73df, #1cc88a);
+    color: white;
+    padding: 120px 20px;
+}
+
+.hero-title {
+    font-size: 50px;
+    animation: slideDown 1s ease;
+}
+
+.hero-text {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Feature Cards */
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* About */
+
+.about-section {
+    background: #222;
+    color: white;
+    padding: 70px 20px;
+}
+
+/* Footer */
+
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Animation */
+
+@keyframes slideDown {
+
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Responsive */
+
+@media (max-width:768px) {
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-section {
+        padding: 80px 15px;
+    }
+
+}

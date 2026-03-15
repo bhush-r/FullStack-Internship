@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>User Manager Dashboard</h1>
+    </header>
+
+    <nav>
+        <button onclick="showPage('formPage')">Add User</button>
+        <button onclick="showPage('listPage')">View Users</button>
+    </nav>
+
+    <!-- Form Page -->
+
+    <section id="formPage">
+
+        <h2>Add New User</h2>
+
+        <form id="userForm">
+
+            <label>Name</label>
+            <input type="text" id="name">
+
+            <label>Email</label>
+            <input type="email" id="email">
+
+            <label>Password</label>
+            <input type="password" id="password">
+
+            <button type="submit">Add User</button>
+
+        </form>
+
+        <p id="error"></p>
+
+    </section>
+
+    <!-- User List Page -->
+
+    <section id="listPage" style="display:none;">
+
+        <h2>Registered Users</h2>
+
+        <ul id="userList"></ul>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
